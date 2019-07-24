@@ -9,3 +9,4 @@ Interactive mode
 qsub -I -n 1 -t 30
 ```
 
+__Example: Running OpenFOAM using Singularity__ 
