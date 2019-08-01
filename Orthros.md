@@ -1,3 +1,15 @@
+__Create an Environment__ 
+```sh 
+$ conda create -n myenv python=3.6.8
+``` 
+To activate this environment, use
+```sh 
+$ conda activate myenv
+``` 
+To deactivate an active environment, use
+```sh 
+$ conda deactivate
+``` 
 
 __Installation of Serial HDF5__  
 
