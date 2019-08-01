@@ -11,6 +11,12 @@ To deactivate an active environment, use
 $ conda deactivate
 ``` 
 
+conda install pytorch torchvision cudatoolkit=9.0 -c pytorch
+pip install opencv-python
+conda install -c conda-forge scikit-image
+conda install scikit-learn
+
+
 __Installation of Serial HDF5__  
 
 ```sh
