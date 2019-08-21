@@ -127,12 +127,16 @@ https://accounts.alcf.anl.gov/
 __15. Transfer Data__  
 
 Please read the following link to setup the Globus account. The Endpoint for Theta is: __alcf#dtn_theta__
-
+```sh
 https://www.alcf.anl.gov/user-guides/using-globus
+``` 
 
+__16. Job Status__  
 
-
-
+Please use the following link to check the job status. 
+```sh   
+https://status.alcf.anl.gov/theta/activity
+``` 
 
 
 
