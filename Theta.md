@@ -43,7 +43,7 @@ __6. Submit the Job__
 To run jobscript.sh with 10 nodes for a maximum of 15 minutes and charge the job to the project duanl:
 
 ```sh  
-$ qsub -n 10 -t 15 -A MyProject jobscript.sh
+$ qsub -n 10 -t 15 -A ultrafastxrayADSP jobscript.sh
 ```  
 Or you can put all the information (time, project name etc) in the job script file: jobscript.sh.
 
