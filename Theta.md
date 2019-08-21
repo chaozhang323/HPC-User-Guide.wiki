@@ -137,6 +137,8 @@ Please use the following link to check the job status.
 ```sh   
 https://status.alcf.anl.gov/theta/activity
 ``` 
+__17. OpenFOAM Example__ 
 
-
-
+```sh 
+/gpfs/mira-home/projects/OpenFOAM/cfdguy-5.x/run/tutorials/incompressible/pimpleFoam/LES/cfdguy_channel395/scriptsForTheTaking/Theta
+``` 
