@@ -139,6 +139,7 @@ https://status.alcf.anl.gov/theta/activity
 ``` 
 __17. OpenFOAM Example__ 
 
+The following folder shows the scripts files for submitting OpenFOAM Jobs. 
 ```sh 
 /gpfs/mira-home/projects/OpenFOAM/cfdguy-5.x/run/tutorials/incompressible/pimpleFoam/LES/cfdguy_channel395/scriptsForTheTaking/Theta
 ``` 
