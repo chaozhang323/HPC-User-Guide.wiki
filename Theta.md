@@ -146,7 +146,7 @@ There are two Debug Queues:
 debug-flat-quad 
 debug-cache-quad 
 ```  
-Debug queue jobs may not request more than 8 nodes. The request time should be less than or equal to 1 hour. Please remember that each compute node has 64 cores.
+Debug queue jobs may not request more than 8 nodes. The request time should be less than or equal to 1 hour. Please remember that each compute node has 64 cores. But you can use less than 64 cores on each node. 
 
 __18. Production Queue__ 
 
