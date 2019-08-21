@@ -138,6 +138,20 @@ Please use the following link to check the job status.
 ```sh   
 https://status.alcf.anl.gov/theta/activity
 ``` 
+
+__17. Debug Queue__  
+
+There are two Debug Queues:
+```sh 
+debug-flat-quad 
+debug-cache-quad 
+```  
+Debug queue jobs may not request more than 8 nodes. The request time should be less than or equal to 1 hour. Please remember that each compute node has 64 cores.
+
+__18. Production Queue__ 
+
+The job should be greater than or equal to 128 nodes for the production queue. If the request nodes = 128 nodes, the request time should be less than or equal to 3 hours.  
+
 __17. OpenFOAM Example__ 
 
 The following folder shows the scripts files for submitting OpenFOAM Jobs. 
