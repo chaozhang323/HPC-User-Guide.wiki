@@ -124,6 +124,13 @@ __14. Account Information__
 
 https://accounts.alcf.anl.gov/
 
+__15. Transfer Data__  
+
+Please read the following link to setup the Globus account. The Endpoint for Theta is: __alcf#dtn_theta__
+
+https://www.alcf.anl.gov/user-guides/using-globus
+
+
 
 
 
